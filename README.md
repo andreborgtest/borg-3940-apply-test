@@ -1,2 +1,3 @@
-# borg-3940-apply-test
-Throwaway repository for a staging test
+# BORG-3940 throwaway test site
+
+Test data only. Safe to delete.
